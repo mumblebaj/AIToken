@@ -8,7 +8,7 @@
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/mumblebaj/AIToken.git"
+    "url": "git+https://github.com/mumblebaj/MMM-AIToken.git"
   },
   "keywords": [
     "MagicMirror",
@@ -20,9 +20,9 @@
   "author": "mumblebaj",
   "license": "MIT",
   "bugs": {
-    "url": "https://github.com/mumblebaj/AIToken/issues"
+    "url": "https://github.com/mumblebaj/MMM-AIToken/issues"
   },
-  "homepage": "https://github.com/mumblebaj/AIToken#readme",
+  "homepage": "https://github.com/mumblebaj/MMM-AIToken#readme",
   "dependencies": {},
   "engines": {
     "node": ">=18"

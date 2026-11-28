@@ -20,7 +20,7 @@ cd ~/MagicMirror/modules
 Clone this repository:
 
 ```bash
-git clone https://github.com/mumblebaj/AIToken.git MMM-AIToken
+git clone https://github.com/mumblebaj/MMM-AIToken.git
 ```
 
 No `npm install` is required. Add the module to `config/config.js`:
