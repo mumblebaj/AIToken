@@ -110,12 +110,12 @@ Module.register("MMM-AIToken", {
 		const sum = document.createElement("div");
 		sum.className = "at-sum";
 		const left = document.createElement("span");
-		left.append("Σ ");
+		left.append("Total: ");
 		const lb = document.createElement("b");
 		lb.textContent = this.fmt(grand);
 		left.appendChild(lb);
 		const right = document.createElement("span");
-		right.append("today ");
+		right.append("Today: ");
 		const rb = document.createElement("b");
 		rb.textContent = this.fmt(today);
 		right.appendChild(rb);
