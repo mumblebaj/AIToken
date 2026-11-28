@@ -1,0 +1,30 @@
+{
+  "name": "mmm-aitoken",
+  "version": "1.0.0",
+  "description": "MagicMirror² module for GitHub Copilot premium request usage per model",
+  "main": "MMM-AIToken.js",
+  "scripts": {
+    "test": "node --test"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/mumblebaj/AIToken.git"
+  },
+  "keywords": [
+    "MagicMirror",
+    "GitHub",
+    "Copilot",
+    "AI",
+    "Usage"
+  ],
+  "author": "mumblebaj",
+  "license": "MIT",
+  "bugs": {
+    "url": "https://github.com/mumblebaj/AIToken/issues"
+  },
+  "homepage": "https://github.com/mumblebaj/AIToken#readme",
+  "dependencies": {},
+  "engines": {
+    "node": ">=18"
+  }
+}
