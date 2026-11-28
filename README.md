@@ -34,7 +34,8 @@ No `npm install` is required. Add the module to `config/config.js`:
     username: "your-github-login",
     token: "YOUR_GITHUB_TOKEN", // or set the GITHUB_TOKEN environment variable
     days: 14,
-    interval: 3600000
+    interval: 3600000,
+    maxWidth: 500
   }
 }
 ```
@@ -48,6 +49,7 @@ No `npm install` is required. Add the module to `config/config.js`:
 | `days` | `14` | Number of days shown (1-31). |
 | `interval` | `3600000` | Refresh interval in ms (minimum 300000). |
 | `header` | `"Copilot usage"` | Module header text. |
+| `maxWidth` | `500` | Maximum module width in pixels. The module shrinks to fit narrower regions. |
 | `barMaxHeight` | `96` | Height of the tallest bar in px. |
 | `showScale` | `true` | Show the "0 – peak" scale line. |
 | `modelColors` | `{}` | Pin a colour to a model, e.g. `{ "Claude Sonnet 5.5": "#c96f4a" }`. |

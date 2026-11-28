@@ -1,15 +1,18 @@
+.MMM-AIToken { max-width: 100%; min-width: 0; }
+.region.right .MMM-AIToken { align-self: flex-end; }
+.region.center .MMM-AIToken { align-self: center; }
 .aitoken { width: 100%; color: #e8e8e8; font-variant-numeric: tabular-nums; }
 .aitoken .at-scale { display: flex; justify-content: space-between; align-items: baseline; margin: 0 0 5px; font-size: 12px; line-height: 14px; color: #9aa3ac; }
 .aitoken .at-scale b { color: #dfe4ea; font-weight: 600; }
-.aitoken .at-chart { display: flex; align-items: flex-end; gap: 4px; width: 100%; }
-.aitoken .at-col { display: flex; flex-direction: column; justify-content: flex-end; align-items: stretch; flex: 1 1 0; min-width: 6px; }
+.aitoken .at-chart { display: flex; align-items: flex-end; gap: min(4px, 1%); width: 100%; }
+.aitoken .at-col { display: flex; flex-direction: column; justify-content: flex-end; align-items: stretch; flex: 1 1 0; min-width: 0; }
 .aitoken .at-stack { display: flex; flex-direction: column; justify-content: flex-end; border-radius: 5px 5px 0 0; overflow: hidden; }
 .aitoken .at-stack.at-today { box-shadow: 0 0 0 2px rgba(255,255,255,.35); }
 .aitoken .at-bar { width: 100%; background-color: var(--bar-col);
 	background-image: linear-gradient(180deg, rgba(255,255,255,.30) 0%, rgba(255,255,255,.05) 45%, rgba(0,0,0,.10) 100%); }
-.aitoken .at-day { height: 16px; text-align: center; font-size: 11px; line-height: 16px; color: #9aa3ac; }
+.aitoken .at-day { height: 16px; overflow: hidden; text-align: center; font-size: 11px; line-height: 16px; color: #9aa3ac; }
 .aitoken .at-legend { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px 16px; margin-top: 14px; font-size: 16px; color: #dfe4ea; }
-.aitoken .at-li { display: inline-flex; align-items: center; }
+.aitoken .at-li { display: inline-flex; align-items: center; max-width: 100%; overflow-wrap: anywhere; }
 .aitoken .at-legend b { color: #fff; font-weight: 700; margin-left: 6px; }
 .aitoken .at-dot { display: inline-block; width: 12px; height: 12px; border-radius: 3px; margin-right: 8px; }
 .aitoken .at-sum { display: flex; justify-content: space-between; align-items: baseline; margin-top: 12px; font-size: 16px; color: #b9c0c8; }

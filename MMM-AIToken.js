@@ -5,12 +5,17 @@ Module.register("MMM-AIToken", {
 		days: 14,
 		interval: 3600000,
 		header: "Copilot usage",
+		maxWidth: 500,
 		barMaxHeight: 96,
 		showScale: true,
 		modelColors: {}
 	},
 
 	start() {
+		if (!Number.isFinite(this.config.maxWidth) || this.config.maxWidth <= 0) {
+			Log.warn("MMM-AIToken: maxWidth must be a positive number of pixels; using 500.");
+			this.config.maxWidth = this.defaults.maxWidth;
+		}
 		this.data_ = null;
 		this.error = null;
 		this.sendSocketNotification("AITOKEN_START", {
@@ -37,6 +42,8 @@ Module.register("MMM-AIToken", {
 	},
 
 	getDom() {
+		const moduleWrapper = document.getElementById(this.identifier);
+		if (moduleWrapper) moduleWrapper.style.width = `${this.config.maxWidth}px`;
 		const w = document.createElement("div");
 		w.className = "aitoken";
 		if (this.error) {
