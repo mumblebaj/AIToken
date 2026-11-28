@@ -5,6 +5,10 @@ A [MagicMirror²](https://magicmirror.builders) module that displays your daily 
 [![Platform](https://img.shields.io/badge/platform-MagicMirror-informational)](https://MagicMirror.builders)
 [![license](https://img.shields.io/github/license/mashape/apistatus.svg)](LICENSE)
 
+![Example](images/image-1.png)
+
+*Illustrative render with sample data.*
+
 ## Install
 
 In your terminal, go to your MagicMirror's Module folder:
